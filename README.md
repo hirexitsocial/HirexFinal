@@ -1,36 +1,75 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Devkraft Ecosystem | Professional Trust Network
 
-## Getting Started
+Devkraft is a Neo-Brutalist professional platform combining a **Job Board, B2B Marketplace, and Event Ticketing system** within one ecosystem.  
+The platform introduces a **cryptographic Trust Score and strict KYC verification** to ensure every participant is a verified human.
 
-First, run the development server:
+---
+
+# 🚀 Core Architecture
+
+## 1. Frontend Heuristics Engine (Zero-Cost KYC)
+
+Instead of relying entirely on expensive backend machine learning models, Devkraft implements a **client-side fraud detection engine** to block suspicious identity attempts instantly.
+
+### Geometry-Based Spoof Prevention
+- Uploaded ID images are analyzed locally using the **Canvas API**
+- The system checks **aspect ratio and orientation**
+- If the image is **portrait**, it is flagged as a **mobile screenshot**
+- Only **landscape scans of physical ID cards** are accepted
+
+### Biometric Cross-Matching Simulation
+- Camera access triggered via **navigator.mediaDevices**
+- Performs a **liveness detection step**
+- Facial nodes are plotted and cross-referenced against the **OCR-extracted ID image**
+- Identity is then bound to the session state
+
+---
+
+## 2. Algorithmic Trust Score Economy
+
+Every verified action within the platform contributes to a **global trust reputation score** managed using **Zustand state management**.
+
+| Action | Trust Score |
+|------|------|
+| Pass KYC Verification | +25 |
+| Reserve Event Seat | +10 |
+| Marketplace Service Procurement | +15 |
+
+Users progress through ecosystem ranks:
+
+Contributor → Verified → Trusted Professional → **Elite Verified**
+
+This trust layer reduces spam, bots, and fake accounts.
+
+---
+
+## 3. Modern Frontend Architecture
+
+The platform is built using modern React infrastructure.
+
+**Framework**
+- Next.js App Router
+
+**Styling**
+- Tailwind CSS v4
+
+**State Management**
+- Zustand
+
+**Design Language**
+- Neo-Brutalist UI
+
+This architecture ensures:
+- Fast rendering
+- Modular components
+- Clean developer experience
+
+---
+
+# 💻 Local Setup (For Judges)
+
+To run the project locally:
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
